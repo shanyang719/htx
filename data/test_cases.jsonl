@@ -1,0 +1,4 @@
+{"id":"q1","input":"What is the leave policy?","expected":"14 days annual leave"}
+{"id":"q2","input":"Who approves travel claims?","expected":"Direct manager"}
+{"id":"q3","input":"What is the dress code?"}
+{"id":"q4","input":"When are salaries paid?","expected":"Last working day of the month"}

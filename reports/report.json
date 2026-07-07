@@ -1,0 +1,38 @@
+{
+  "valid_tests": 3,
+  "malformed_tests": 1,
+  "passed": 1,
+  "failed": 1,
+  "endpoint_errors": 1,
+  "model_pass_rate": 0.5,
+  "average_score": 0.55,
+  "input_errors": [
+    "Line 3: Missing required fields: expected"
+  ],
+  "results": [
+    {
+      "id": "q1",
+      "expected": "14 days annual leave",
+      "actual": "",
+      "score": 0,
+      "passed": false,
+      "error": "Endpoint timeout"
+    },
+    {
+      "id": "q2",
+      "expected": "Direct manager",
+      "actual": "Travel claims are approved by your direct manager.",
+      "score": 0.9,
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "q4",
+      "expected": "Last working day of the month",
+      "actual": "You will not be paid",
+      "score": 0.20408163265306123,
+      "passed": false,
+      "error": null
+    }
+  ]
+}
